@@ -12,6 +12,7 @@ dawkinsia
 deathpwny
 devinian
 doublewbrothers
+dracontiar
 esuka
 genjilim
 graypaint
@@ -25,12 +26,14 @@ kp-shadowsquirrel
 misteelala
 mistydash
 mysticalpha
+nadnerbd
 ncmares
 otakuap
 pelate
 ponykillerx
 raikoh-illust
 rain-gear
+rallerae
 rublegun
 sambaneko
 sararichard
