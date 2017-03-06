@@ -1,6 +1,5 @@
 ```
 adlynh
-aeronjvl
 agamnentzar
 ajvl
 alanjcastonguay
